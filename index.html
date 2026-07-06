@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cold Eye — Notes, not verdicts. (Waitlist)</title>
+  <meta name="description" content="Cold Eye reads your whole screenplay and returns a prioritized, page-cited revision plan. No grades, no verdicts. Join the waitlist — first 50 signups get a free coverage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #101820;
+    --page: #FAFAF7;
+          --ice: #A8D4E2;
+          --steel: #5B7C99;
+    --signal: #C0392B;
+      }
+  * { box-sizing: border-box; }
+  body {
+        margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+}
+  h1, h2, h3 { font-family: 'Lora', serif; font-weight: 600; margin: 0 0 0.5em; }
+  .chip {
+        font-family: 'Courier Prime', monospace;
+    background: rgba(168, 212, 226, 0.35);
+    border-bottom: 2px solid var(--ice);
+    padding: 0 0.35em;
+    white-space: nowrap;
+}
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header.site { padding: 32px 0 8px; }
+  .brand-row { display: flex; align-items: center; gap: 12px; max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  .brand-row svg { width: 34px; height: 34px; flex-shrink: 0; }
+  .brand-row .wordmark { font-family: 'Lora', serif; font-weight: 600; letter-spacing: 0.12em; font-size: 20px; }
+  .hero { padding: 56px 0 40px; border-bottom: 1px solid rgba(16,24,32,0.08); }
+  .eyebrow {
+        font-family: 'Courier Prime', monospace;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--steel);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+  .hero h1 { font-size: 44px; line-height: 1.1; }
+  .hero .subhead { font-size: 18px; max-width: 620px; margin: 18px 0 28px; }
+  .proof-strip {
+        font-family: 'Courier Prime', monospace;
+    font-size: 13px;
+    color: var(--steel);
+    margin-top: 18px;
+}
+  section { padding: 44px 0; border-bottom: 1px solid rgba(16,24,32,0.08); }
+  section:last-of-type { border-bottom: none; }
+  section h2 { font-size: 26px; }
+  ul.features { list-style: none; padding: 0; margin: 0; }
+  ul.features li { padding: 12px 0; border-top: 1px solid rgba(16,24,32,0.08); }
+  ul.features li:first-child { border-top: none; }
+  .steps { display: grid; gap: 18px; margin-top: 18px; }
+  .step { display: flex; gap: 14px; }
+  .step-num {
+        font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--steel);
+    font-size: 20px;
+    flex-shrink: 0;
+    width: 28px;
+}
+  .founder { display: flex; gap: 20px; align-items: flex-start; }
+  .founder-quote { font-style: italic; }
+  .signoff { margin-top: 18px; font-family: 'Lora', serif; }
+  .founding-box {
+        background: var(--ink);
+    color: var(--page);
+    padding: 28px;
+    border-radius: 4px;
+}
+  .founding-box h2 { color: var(--page); }
+  .founding-box .chip { background: rgba(168,212,226,0.18); border-bottom-color: var(--ice); color: var(--ice); }
+  .faq-item { margin-bottom: 22px; }
+  .faq-item h3 { font-size: 17px; margin-bottom: 6px; }
+  .faq-item p { margin: 0; }
+  .final-cta { text-align: center; padding: 56px 0 70px; }
+  .final-cta h2 { font-size: 30px; }
+
+  /* --- Waitlist form --- */
+  .waitlist-form {
+        display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+}
+  .waitlist-form input[type="email"] {
+    flex: 1 1 260px;
+    padding: 14px 16px;
+    border: 1px solid var(--ink);
+    border-radius: 3px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    background: var(--page);
+    color: var(--ink);
+  }
+  .waitlist-form button {
+        padding: 14px 24px;
+    background: var(--signal);
+    color: var(--page);
+    border: none;
+    border-radius: 3px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+}
+  .waitlist-form button:hover { opacity: 0.9; }
+  .form-microcopy {
+        font-family: 'Courier Prime', monospace;
+    font-size: 12px;
+    color: var(--steel);
+    margin-top: 8px;
+}
+  .final-cta .waitlist-form { justify-content: center; max-width: 520px; margin: 22px auto 0; }
+
+  footer.site {
+    padding: 32px 0 48px;
+    font-size: 13px;
+    color: var(--steel);
+    text-align: center;
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 32px; }
+    .founder { flex-direction: column; }
+      }
+</style>
+      </head>
+      <body>
+
+      <header class="site">
+        <div class="brand-row">
+          <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+            <defs><radialGradient id="lite" cx="42%" cy="34%" r="75%"><stop offset="0%" stop-color="#7fa8c8"/><stop offset="45%" stop-color="#3F6FA5"/><stop offset="100%" stop-color="#2b4d73"/></radialGradient><radialGradient id="beam" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#FAFAF7"/><stop offset="22%" stop-color="#A4C9E0"/><stop offset="55%" stop-color="#101820"/><stop offset="100%" stop-color="#101820"/></radialGradient></defs>
+            <circle cx="256.0" cy="256.0" r="108.9" fill="url(#beam)"/>
+            <path d="M 491.52 256.00 A 235.52 235.52 0 0 1 422.54 422.54 Q 360.58 405.27 271.60 349.43 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 422.54 422.54 A 235.52 235.52 0 0 1 256.00 491.52 Q 224.40 435.50 200.96 333.09 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 256.00 491.52 A 235.52 235.52 0 0 1 89.46 422.54 Q 106.73 360.58 162.57 271.60 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 89.46 422.54 A 235.52 235.52 0 0 1 20.48 256.00 Q 76.50 224.40 178.91 200.96 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 20.48 256.00 A 235.52 235.52 0 0 1 89.46 89.46 Q 151.42 106.73 240.40 162.57 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 89.46 89.46 A 235.52 235.52 0 0 1 256.00 20.48 Q 287.60 76.50 311.04 178.91 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 256.00 20.48 A 235.52 235.52 0 0 1 422.54 89.46 Q 405.27 151.42 349.43 240.40 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <path d="M 422.54 89.46 A 235.52 235.52 0 0 1 491.52 256.00 Q 435.50 287.60 333.09 311.04 Z" fill="url(#lite)" stroke="#101820" stroke-width="3.072" stroke-linejoin="round"/>
+            <circle cx="256.0" cy="256.0" r="11.264" fill="#FAFAF7"/>
+            <circle cx="256.0" cy="256.0" r="238.6" fill="none" stroke="#2b4d73" stroke-width="7.168"/>
+          </svg>
+          <span class="wordmark">COLD EYE</span>
+        </div>
+      </header>
+
+      <div class="wrap hero">
+        <div class="eyebrow">Revision notes for screenwriters — opening soon</div>
+  <h1>Notes, not verdicts.</h1>
+  <p class="subhead">Upload your feature screenplay. Cold Eye reads all of it and returns a prioritized revision plan — every claim cited to a page, the top five problems ranked by leverage, each ending in a concrete rewrite move. No grade. No PASS/CONSIDER. No flattery. We're finishing the last mile before opening the doors — get on the list to be first in.</p>
+
+        <form class="waitlist-form" action="#" method="post">
+          <input type="email" name="fields[email]" placeholder="you@email.com" required aria-label="Email address">
+          <button type="submit">Join the waitlist</button>
+  </form>
+
+  <div class="proof-strip">Every note cites a page · Built by a screenwriter · Zero grades, ever · First 50 signups get a free coverage</div>
+</div>
+
+<div class="wrap">
+
+  <section id="problem">
+    <h2>Coverage was never built for you.</h2>
+    <p>Script coverage exists so producers can decide whether to <em>buy</em>. That's why it ends in a verdict — PASS, CONSIDER, a number out of ten. You're not deciding whether to buy your script. You're deciding <strong>what to rewrite first.</strong></p>
+          <p>So you pay $79&ndash;$300, wait one to three weeks, and get back a logline you already knew, a grade that stings, and three notes vague enough to fit any script ever written.</p>
+          <p><strong>A verdict tells you where you rank. A revision plan tells you what to do Monday morning.</strong></p>
+        </section>
+
+        <section id="what-you-get">
+          <h2>Ten sections. One job: your next draft.</h2>
+    <ul class="features">
+      <li><strong>Top 5 Revision Priorities, ranked by leverage</strong> — not five random notes; five fixes ordered by which one unlocks the others, each with page-anchored beats and a concrete rewrite move.</li>
+      <li><strong>Every single claim cites a page.</strong> "The midpoint stalls" is an opinion. "Your protagonist makes no active choice between <span class="chip">p. 34</span> and <span class="chip">p. 68</span> — here are four beats where she could" is a revision plan.</li>
+            <li><strong>A full read</strong> — Structural Walk, Character Notes, Dialogue Notes, Scene Diagnostics, and Reader Experience. Diagnostic, not descriptive.</li>
+            <li><strong>A numbered Rewrite Plan</strong> — concrete next-session actions, in order. Start tomorrow morning.</li>
+      <li><strong>Zero hedging — enforced by software.</strong> A report that says "maybe," "perhaps," grades you, or renders a verdict cannot ship. A quality gate blocks it before the PDF is ever built.</li>
+          </ul>
+        </section>
+
+        <section id="how-it-works">
+          <h2>How it will work</h2>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div><strong>Upload</strong> your feature screenplay (PDF).</div></div>
+            <div class="step"><div class="step-num">2</div><div><strong>We read all of it.</strong> Five specialist analysis passes plus a synthesis pass, tuned line-by-line against professional human coverage.</div></div>
+            <div class="step"><div class="step-num">3</div><div><strong>Your report lands in about fifteen minutes</strong> — in your inbox and at a private link. Ten sections, page-cited, PDF.</div></div>
+          </div>
+        </section>
+
+        <section id="trust">
+          <h2>Your script stays yours. Full stop.</h2>
+          <ul class="features">
+            <li>Your script is <strong>never used to train AI models.</strong> Processing happens via enterprise API under contractual no-training terms.</li>
+            <li>Files are stored encrypted and <strong>deleted on request</strong> — one email.</li>
+      <li>You keep all rights, always. No leaderboard, no database producers browse, no "industry exposure."</li>
+            <li>Cold Eye <strong>analyzes — it never writes.</strong> Not one line of dialogue, not one scene suggestion ghostwritten. The rewrite is yours.</li>
+          </ul>
+        </section>
+
+        <section id="founder">
+          <h2>Why I built this</h2>
+          <div class="founder">
+            <div>
+              <p>I'm a screenwriter. I've bought coverage eleven times. What I got back was graded homework: a verdict on top, adjectives underneath, and maybe one note worth the money. The note I actually needed &mdash; <em>what do I fix first, and where does it live on the page</em> &mdash; never came.</p>
+        <p>So I built the reader I wanted: one that reads the whole script, cites every claim, ranks the problems by leverage, and is physically incapable of hedging or flattering. I tested it against professional human coverage until I couldn't tell which was which &mdash; except the machine cited more pages.</p>
+              <p>Don't take my word for it. When we open, read the notes and judge for yourself.</p>
+              <p class="signoff">&mdash; Todd Ireland, founder</p>
+      </div>
+    </div>
+  </section>
+
+        <section id="founding">
+          <div class="founding-box">
+            <h2>Join early, get read first.</h2>
+      <p>We're opening in small batches so every early report gets a careful human check before it goes out. Join the waitlist now and:</p>
+            <ul class="features" style="border-top:none;">
+              <li style="border-top:1px solid rgba(250,250,247,0.15);">The <strong>first 50 signups</strong> get one full Cold Eye coverage <strong>free</strong> when we open, in exchange for honest feedback.</li>
+              <li style="border-top:1px solid rgba(250,250,247,0.15);">You'll hear the moment we're live &mdash; no spam, no drip campaign, just the launch email and the occasional craft note.</li>
+      </ul>
+    </div>
+        </section>
+
+        <section id="faq">
+          <h2>Questions</h2>
+          <div class="faq-item">
+            <h3>Is this just an AI reading my script?</h3>
+            <p>Cold Eye is a fixed ten-section analysis pipeline: five specialist passes (structure, character, dialogue, scenes, reader experience) plus a synthesis pass that ranks priorities by leverage &mdash; tuned against professional human coverage and enforced by a quality gate that rejects hedging, grades, verdicts, and generic notes before a report can ship.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Will my script be used to train AI?</h3>
+      <p>No. Processing happens via API under no-training terms. Your file is stored encrypted and deleted on request.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does it grade my script or tell me if it's "good"?</h3>
+            <p>No &mdash; by design. Verdicts are for producers deciding whether to buy. Cold Eye tells you what's strongest on the page, what to fix first, and exactly where.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What will it cost?</h3>
+            <p>$24.99 for a full coverage &mdash; one script, one price, no subscription. Human coverage runs $79&ndash;$300 and takes one to three weeks.</p>
+          </div>
+          <div class="faq-item">
+            <h3>When do you open?</h3>
+            <p>Soon &mdash; join the waitlist and you'll be the first to know, before it's announced anywhere else.</p>
+    </div>
+  </section>
+
+</div>
+
+<div class="wrap final-cta">
+  <h2>Your next draft is almost here.</h2>
+        <p>Stop paying $300 for a verdict. Get on the list for the revision plan.</p>
+
+        <form class="waitlist-form" action="#" method="post">
+          <input type="email" name="fields[email]" placeholder="you@email.com" required aria-label="Email address">
+          <button type="submit">Join the waitlist</button>
+  </form>
+
+  <div class="form-microcopy">No spam. One launch email. Unsubscribe anytime.</div>
+</div>
+
+<footer class="site">
+  &copy; 2026 Cold Eye &middot; hello@coldeyenotes.com
+</footer>
+
+</body>
+</html>
